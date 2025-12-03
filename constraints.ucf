@@ -1,0 +1,47 @@
+# =================================================================
+# Clock
+# =================================================================
+NET "clk" LOC = "E12" | IOSTANDARD = LVCMOS33; [cite: 921]
+NET "clk" PERIOD = 20.0ns HIGH 50%;
+
+# =================================================================
+# Reset Button (BTN_EAST)
+# =================================================================
+NET "reset" LOC = "T16" | IOSTANDARD = LVCMOS33 | PULLDOWN; [cite: 697]
+
+# =================================================================
+# PS/2 Keyboard Port
+# =================================================================
+# PS2_CLK1 (Primary Clock)
+NET "ps2_clk"  LOC = "W12" | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1999]
+# PS2_DATA1 (Primary Data)
+NET "ps2_data" LOC = "V11" | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1992]
+
+# =================================================================
+# Character LCD (16x2) - 8-bit Interface
+# =================================================================
+NET "lcd_e"  LOC = "AB4"  | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1116]
+NET "lcd_rs" LOC = "Y14"  | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1119]
+NET "lcd_rw" LOC = "W13"  | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1122]
+
+# LCD Data Bus (DB0 to DB7)
+NET "lcd_db<7>" LOC = "Y15"  | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1084]
+NET "lcd_db<6>" LOC = "AB16" | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1089]
+NET "lcd_db<5>" LOC = "Y16"  | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1094]
+NET "lcd_db<4>" LOC = "AA12" | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1098]
+NET "lcd_db<3>" LOC = "AB12" | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1101]
+NET "lcd_db<2>" LOC = "AB17" | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1105]
+NET "lcd_db<1>" LOC = "AA13" | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1109]
+NET "lcd_db<0>" LOC = "Y13"  | IOSTANDARD = LVCMOS33 | DRIVE = 8 | SLEW = SLOW; [cite: 1112]
+
+# =================================================================
+# LEDs (Used for Debugging/Lives Count)
+# =================================================================
+NET "leds<7>" LOC = "W21" | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 8; [cite: 784]
+NET "leds<6>" LOC = "Y22" | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 8; [cite: 785]
+NET "leds<5>" LOC = "V20" | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 8; [cite: 786]
+NET "leds<4>" LOC = "V19" | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 8; [cite: 787]
+NET "leds<3>" LOC = "U19" | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 8; [cite: 788]
+NET "leds<2>" LOC = "U20" | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 8; [cite: 789]
+NET "leds<1>" LOC = "T19" | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 8; [cite: 790]
+NET "leds<0>" LOC = "R20" | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 8; [cite: 791]
